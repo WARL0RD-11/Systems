@@ -1,6 +1,7 @@
 // Copyright Epic Games, Inc. All Rights Reserved.
 
 using UnrealBuildTool;
+using UnrealBuildTool.Rules;
 
 public class SystemsSandbox : ModuleRules
 {
@@ -16,7 +17,8 @@ public class SystemsSandbox : ModuleRules
 			"EnhancedInput",
 			"AIModule",
 			"StateTreeModule",
-			"GameplayStateTreeModule",
+            "GameplayTags",
+            "GameplayStateTreeModule",
 			"UMG",
 			"Slate"
 		});
